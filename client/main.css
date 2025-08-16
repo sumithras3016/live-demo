@@ -1,0 +1,168 @@
+/* LET THE STYLING BEGIN */* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ffffff, #fcfcfc);
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  color: #333;
+}
+
+.container {
+  background-color: #444244;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  max-width: 1000px;
+  width: 100%;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #fdfdfd;
+}
+
+form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+form input[type="text"],
+form input[type="date"] {
+  padding: 12px;
+  font-size: 16px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+form button {
+  background-color: #fffdff;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+form button:hover {
+  background-color: #a4a3ce;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+th, td {
+  padding: 14px;
+  text-align: center;
+  border: 1px solid #6e6a6a;
+  border-radius: 4px;
+}
+
+/* Column Colors */
+th:nth-child(1),
+td:nth-child(1) {
+  background-color: #fffdfd; /* Pink - Task */
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  background-color: #e3f2fd; /* Light Blue - Completed On */
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+  background-color: #e9e9e9; /* Light Green - Due Date */
+}
+
+th:nth-child(4),
+td:nth-child(4) {
+  background-color: #ffffff; /* Light Orange - Status */
+}
+
+th:nth-child(5),
+td:nth-child(5) {
+  background-color: #f3e5f5; /* Lavender - Done */
+}
+
+th:nth-child(6),
+td:nth-child(6) {
+  background-color: #ffebee; /* Light Red - Delete */
+}
+
+th {
+  font-weight: 600;
+  font-size: 16px;
+  color: #222;
+}
+
+
+
+.status-completed {
+  background-color: #d4edda;
+  color: green;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.status-overdue {
+  background-color: #f8d7da;
+  color: red;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.status-process {
+  background-color: #fff3cd;
+  color: #0e0d0d;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+td button {
+  background-color: #726b6b;
+  color: white;
+}
+
+td button:hover {
+  background-color: #3734a3;
+}
+
+@media (max-width: 768px) {
+  form {
+    flex-direction: column;
+  }
+
+  form input, form button {
+    width: 100%;
+  }
+
+  table {
+    font-size: 14px;
+  }
+  
+}
